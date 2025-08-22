@@ -1,0 +1,8 @@
+entity And_Gate is 
+    port (A : in bit; B : in bit; Y : out bit);
+end entity;
+
+architecture Behavioral of And_Gate is 
+begin 
+    Y <= A and B;
+end architecture;
